@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "250622336788",
+    "project_id": "nahdat-aliraq-758c6",
+    "storage_bucket": "nahdat-aliraq-758c6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:250622336788:android:463b5d396c586acbbe6c01",
+        "android_client_info": {
+          "package_name": "com.example.nahdat_aliraq"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrObClIDCY7h5o2VG615VsJ19Wx4z2wW4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
